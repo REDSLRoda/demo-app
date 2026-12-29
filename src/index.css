@@ -1,0 +1,69 @@
+/* Count padding and border inside each element's width */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 1rem;
+  font-family: system-ui, sans-serif;
+  background: #f4f5f7;
+  color: #1f2933;
+}
+
+/* Centred column that shrinks on small screens (responsive) */
+#root {
+  max-width: 480px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Full-width fields and buttons, easy to tap on phones */
+input,
+button {
+  width: 100%;
+  margin: 0.5rem 0;
+  padding: 0.75rem;
+  font: inherit;
+  border: 1px solid #cbd2d9;
+  border-radius: 8px;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li a {
+  display: block; /* makes the whole row clickable */
+  padding: 0.75rem;
+  border-bottom: 1px solid #e4e7eb;
+}
+
+a {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+li a:hover {
+  background: #eff6ff;
+}
+
+/* Error messages */
+[role="alert"] {
+  color: #c62828;
+}
