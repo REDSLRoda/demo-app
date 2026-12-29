@@ -1,16 +1,39 @@
-# React + Vite
+# React Demo App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React app with a mock login, a searchable user list and a user detail page.
 
-Currently, two official plugins are available:
+## Run it
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Requires Node.js 22.12 or newer.
 
-## React Compiler
+```bash
+npm install
+npm run dev
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Open http://localhost:5173 and log in with `+254712345678`.
 
-## Expanding the ESLint configuration
+## Test it
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm test
+```
+
+## Features
+
+- Phone number validation and mock login
+- Protected routes, with login saved in localStorage
+- User list from JSONPlaceholder, with live search
+- User detail page
+- Loading and error states
+
+## Built with
+
+React, Vite, React Router, Context API, plain CSS, Vitest and React Testing Library
+
+## Structure
+
+- `src/pages`: the three screens
+- `src/components`: reusable pieces
+- `src/services`: API calls and validation
+- `src/context`: login state
